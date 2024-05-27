@@ -1,0 +1,27 @@
+# Sidebar
+
+- [Home](Home)
+- **Documentation**
+  - [ECS Documentation](ECS-documentation)
+- **Guides**
+  - [How to Create an Entity](How-to-create-Entity)
+  - [How to Create Your Map](How-to-create-your-Map)
+  - [How Our ECS Works](How-work-our-ECS)
+  - [Keys Configuration](Keys-configuration)
+  - [Game Mode](Game-mode)
+- **Components**
+  - [Active Item Component](Active-item-component)
+  - [Animation Component](Animation-component)
+  - [Clickable Component](Clickable-component)
+  - [Collision Component](Collision-component)
+  - [Damage Component](Damage-component)
+  - [Draw Component](Draw-component)
+  - [Health Component](Health-component)
+  - [Interaction Zone Component](Interaction-zone-component)
+  - [Inventory Component](Inventory-component)
+  - [Pickable Component](Pickable-component)
+  - [Position Component](Position-component)
+  - [Temporary Component](Temporary-component)
+  - [Text Component](Text-component)
+  - [Velocity Component](Velocity-component)
+  - [Warp Component](Warp-component)
