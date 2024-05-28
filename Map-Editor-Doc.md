@@ -2,7 +2,7 @@
 
 ### First, the TOML to define your tiles : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;<i>[For TOML syntax](https://github.com/My_RPG_Maker/wiki/How-to-create-Entity)</i>
+&nbsp;&nbsp;&nbsp;&nbsp;<i>[For TOML syntax](https://github.com/57ave/My_RPG_Maker/wiki/How-to-create-Entity)</i>
 
 #### The sprite (required)
 &nbsp;&nbsp;&nbsp;&nbsp;To define what image will represent the tile, use keyword `SPRITE`

@@ -20,9 +20,9 @@ Toml's work with object to declare one do `[My_Obj]` and directly bellow that yo
 
 ### You'll see what you need to create each component
 
-* [Draw Component](https://github.com/My_RPG_Maker/wiki/Draw-component)
-* [Position Component](https://github.com/My_RPG_Maker/wiki/Position-component)
-* [Health Component](https://github.com/My_RPG_Maker/wiki/Health-component)
-* [Game Mode](https://github.com/My_RPG_Maker/wiki/Game-mode)
+* [Draw Component](https://github.com/57ave/My_RPG_Maker/wiki/Draw-component)
+* [Position Component](https://github.com/57ave/My_RPG_Maker/wiki/Position-component)
+* [Health Component](https://github.com/57ave/My_RPG_Maker/wiki/Health-component)
+* [Game Mode](https://github.com/57ave/My_RPG_Maker/wiki/Game-mode)
 
 
